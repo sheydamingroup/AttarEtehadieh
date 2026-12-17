@@ -1,0 +1,111 @@
+{
+ "settings": {
+  "pageTitle": "اتحادیه صنف عطار تهران",
+  "theme": "light",
+  "themeToggle": true,
+  "light": {
+   "bg": "#ffffff",
+   "bg2": "",
+   "btn": "#2e4a62",
+   "btnText": "#ffffff"
+  },
+  "dark": {
+   "bg": "#0f1a24",
+   "bg2": "",
+   "btn": "#3a5d7c",
+   "btnText": "#ffffff"
+  },
+  "showFrame": true,
+  "showDivider": true,
+  "newTab": true,
+  "maintenance": false,
+  "maintenanceText": "این صفحه به‌زودی فعال می‌شود"
+ },
+ "images": {
+  "logo": "assets/logo.png",
+  "title": "assets/title.png",
+  "frame": "assets/frame-1795773213274.jpg",
+  "divider": "assets/divider-1795773223299.jpg",
+  "ornament": "assets/orn.png"
+ },
+ "buttons": [
+  {
+   "label": "سایت",
+   "url": "https://etehadieattar.com/",
+   "group": "top",
+   "visible": true
+  },
+  {
+   "label": "اینستاگرام",
+   "url": "https://www.instagram.com/etehadeiehatar?hvrq=MWlhb3RndnA5em15ZQ==",
+   "group": "top",
+   "visible": true
+  },
+  {
+   "label": "عطار",
+   "url": "https://ble.ir/Attaran_Etehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "زعفران و بذر",
+   "url": "https://ble.ir/zaferanEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "شوینده",
+   "url": "https://ble.ir/shoyandehEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "ادویه و عرقیات",
+   "url": "https://ble.ir/AdviehEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "صابون و بوگیر",
+   "url": "https://ble.ir/sabonEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "حبوبات و سقط فروش",
+   "url": "https://ble.ir/HobobatEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "توتون و دخانیات",
+   "url": "https://ble.ir/DokhaniaEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "گیاهان دارویی",
+   "url": "https://ble.ir/GyahanEtehadieh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "قهوه",
+   "url": "https://ble.ir/gahvehEtehadueh",
+   "group": "main",
+   "visible": true
+  },
+  {
+   "label": "چای",
+   "url": "https://ble.ir/chayEtehadieh",
+   "group": "main",
+   "visible": true
+  }
+ ],
+ "palette": [],
+ "fonts": {
+  "custom": [],
+  "buttons": "",
+  "body": ""
+ }
+}
